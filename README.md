@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00873E,50:0F766E,100:0F172A&height=210&section=header&text=Edilson%20Ferreira&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20Automa%C3%A7%C3%A3o%2C%20Dados%20%26%20Intelig%C3%AAncia%20em%20Sa%C3%BAde&descAlignY=60&descSize=18" width="100%" alt="Banner Edilson Ferreira"/>
+  <img src="./assets/banner.svg" width="100%" alt="Banner Edilson Ferreira"/>
 </div>
 
 <p align="center">

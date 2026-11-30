@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Edilson Ferreira — Python Developer | Automação, Dados e Inteligência em Saúde">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00873E"/>
+      <stop offset="52%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#86EFAC" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#86EFAC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="88%" cy="82%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.10"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#bgGrad)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#dotGrid)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glowLeft)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glowRight)"/>
+
+  <path d="M0,210 C260,255 540,175 840,218 C1010,242 1120,218 1200,198 L1200,260 L0,260 Z" fill="#0F172A" fill-opacity="0.25"/>
+
+  <rect x="68" y="44" width="248" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1"/>
+  <circle cx="88" cy="59" r="4.5" fill="#4ADE80"/>
+  <text x="102" y="64" fill="#ECFDF5" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" letter-spacing="0.8">PYTHON • BI • AUTOMAÇÃO</text>
+
+  <text x="68" y="136" fill="#FFFFFF" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="56" font-weight="800" letter-spacing="-0.8">Edilson Ferreira</text>
+
+  <rect x="68" y="152" width="110" height="4" rx="2" fill="url(#accentGrad)"/>
+
+  <text x="68" y="192" fill="#E2E8F0" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="500">Automação, Dados &amp; Inteligência em Saúde</text>
+  <text x="68" y="222" fill="#94A3B8" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="500">Streamlit • Pandas • Plotly • PostgreSQL • Oracle • Meta WhatsApp Cloud API</text>
+
+  <g transform="translate(960, 56)" opacity="0.92">
+    <rect x="0" y="0" width="176" height="148" rx="14" fill="#0F172A" fill-opacity="0.38" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.2"/>
+    <circle cx="20" cy="20" r="4.5" fill="#F87171"/>
+    <circle cx="35" cy="20" r="4.5" fill="#FBBF24"/>
+    <circle cx="50" cy="20" r="4.5" fill="#4ADE80"/>
+    <rect x="20" y="42" width="62" height="7" rx="3.5" fill="#4ADE80" fill-opacity="0.85"/>
+    <rect x="90" y="42" width="44" height="7" rx="3.5" fill="#94A3B8" fill-opacity="0.65"/>
+    <rect x="28" y="60" width="96" height="7" rx="3.5" fill="#38BDF8" fill-opacity="0.8"/>
+    <rect x="28" y="78" width="74" height="7" rx="3.5" fill="#E2E8F0" fill-opacity="0.7"/>
+    <rect x="28" y="96" width="116" height="7" rx="3.5" fill="#2DD4BF" fill-opacity="0.85"/>
+    <rect x="20" y="116" width="54" height="7" rx="3.5" fill="#A78BFA" fill-opacity="0.8"/>
+    <rect x="82" y="116" width="68" height="7" rx="3.5" fill="#4ADE80" fill-opacity="0.75"/>
+  </g>
+</svg>
